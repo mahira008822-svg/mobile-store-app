@@ -1,0 +1,6 @@
+{
+  "name": "AI App Maker",
+  "description": "Describe any app or website in plain language and generate a live interactive preview with complete single-file HTML, CSS, and JavaScript code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
